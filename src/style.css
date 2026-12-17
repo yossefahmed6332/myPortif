@@ -1,0 +1,27 @@
+:root{color-scheme:dark}*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;color:#f4f0ff;font:16px/1.65 system-ui,sans-serif;background:radial-gradient(900px 700px at 90% 0,#512bd4,transparent),radial-gradient(800px 600px at 0 50%,#063f73,transparent),#0a0320}
+nav,header,main,footer{max-width:1100px;margin:auto;padding:20px}
+nav{display:flex;gap:22px;flex-wrap:wrap}a{color:#6ee7ff;overflow-wrap:anywhere}
+header{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:center;min-height:80vh}
+h1{font-size:clamp(3rem,9vw,6rem);line-height:1;margin:0;background:linear-gradient(90deg,#fff,#b69cff,#4fe0ff,#fff) 0/300%;-webkit-background-clip:text;background-clip:text;color:transparent;animation:flow 8s linear infinite}
+h2{font-size:2rem}section{scroll-margin-top:20px}main section{margin-top:90px}
+.btn{display:inline-block;background:linear-gradient(120deg,#b69cff,#4fe0ff);color:#10052b;font-weight:700;padding:12px 24px;border-radius:40px;text-decoration:none;transition:.2s}
+.btn:hover{transform:translateY(-3px);box-shadow:0 12px 34px #7b4dff}
+.pipe,.card{background:#120835cc;border:1px solid #5b3fc4;border-radius:18px;padding:22px}
+.pipe{box-shadow:0 0 70px #7b4dff66}
+button{font:inherit;color:inherit;background:none;border:1px solid #6d53d6;border-radius:30px;padding:6px 14px;margin:0 8px 8px 0;cursor:pointer}
+button[aria-pressed=true]{background:#b69cff;color:#10052b}
+ol{list-style:none;padding:0}
+li{transition:.3s}
+ol li{padding:8px 14px;margin:6px 0;border-left:4px solid #3d2a86;opacity:.4}
+ol li.on{opacity:1;border-color:#4fe0ff;background:#4fe0ff22;transform:translateX(10px)}
+ol li.fail{opacity:1;border-color:#ff6b9a;background:#ff6b9a33}
+output{display:block;min-height:54px}.ok b{color:#63f5b0}.fail b{color:#ff8fb1}
+.card{margin:12px 0 20px;animation:rise .4s}
+.chips{display:flex;flex-wrap:wrap;gap:12px;list-style:none;padding:0}
+.chips li{border:1px solid #6d53d6;border-radius:30px;padding:8px 18px;background:#1b0d4a}
+.chips li:hover{transform:translateY(-6px) rotate(-2deg);background:#512bd4}
+footer{padding-block:80px;display:flex;flex-wrap:wrap;gap:20px;align-items:center}footer h2{width:100%;margin:0}
+@keyframes flow{to{background-position:-300%}}@keyframes rise{from{opacity:0;transform:translateY(14px)}}
+@media(max-width:800px){header{grid-template-columns:1fr}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
