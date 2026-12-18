@@ -1,0 +1,56 @@
+*,
+*::before,
+*::after { box-sizing: border-box; }
+
+html { scroll-behavior: smooth; }
+
+body {
+  margin: 0;
+  color: var(--text);
+  font: 16px/1.65 system-ui, sans-serif;
+  background:
+    radial-gradient(900px 700px at 90% 0, var(--bg-glow-violet), transparent),
+    radial-gradient(800px 600px at 0 50%, var(--bg-glow-blue), transparent),
+    var(--bg);
+}
+
+a { color: var(--link); overflow-wrap: anywhere; }
+
+h1 {
+  margin: 0;
+  font-size: clamp(3rem, 9vw, 6rem);
+  line-height: 1;
+  color: transparent;
+  background: linear-gradient(90deg, #fff, var(--accent-violet), var(--accent-cyan), #fff) 0 / 300%;
+  -webkit-background-clip: text;
+  background-clip: text;
+  animation: flow 8s linear infinite;
+}
+
+h2 { font-size: 2rem; }
+
+section { scroll-margin-top: var(--gutter); }
+
+button {
+  margin: 0 8px 8px 0;
+  padding: 6px 14px;
+  font: inherit;
+  color: inherit;
+  background: none;
+  border: 1px solid var(--border-control);
+  border-radius: 12px;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+button:hover { border-color: var(--accent-cyan); transform: translateY(-2px); }
+
+button[aria-pressed='true'] {
+  color: var(--ink-on-accent);
+  background: var(--accent-violet);
+}
+
+:focus-visible {
+  outline: 2px solid var(--accent-cyan);
+  outline-offset: 3px;
+}
